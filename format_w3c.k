@@ -1,7 +1,7 @@
 namespace format_w3c;
 
 import std;
-import .internal.core;
+import .internal.format_w3c_core;
 
 struct W3cLog {
     field_count: i64 = 0,
@@ -25,7 +25,7 @@ fn parse_access(src: const u8[:], out: W3cLog&) -> i64 {
             continue;
         }
         if starts_with(line, "#Fields:") {
-            let cols = core::count_space_tokens(trim(line[8..]));
+            let cols = format_w3c_core::count_space_tokens(trim(line[8..]));
             if cols <= 0 {
                 out.error_line = lineno;
                 return 1;
@@ -40,7 +40,7 @@ fn parse_access(src: const u8[:], out: W3cLog&) -> i64 {
             out.error_line = lineno;
             return 1;
         }
-        let col_cnt = core::count_space_tokens(line);
+        let col_cnt = format_w3c_core::count_space_tokens(line);
         if col_cnt != next.field_count {
             out.error_line = lineno;
             return 2;

@@ -1,4 +1,4 @@
-namespace core;
+namespace format_w3c_core;
 
 import std;
 
