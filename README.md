@@ -1,6 +1,6 @@
 # k-format-w3c
 
-K0358 · 访问日志解析 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0358 · 访问日志解析 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 W3C Extended Log Format 访问日志解析，校验 #Fields: 列头定义并按列数严格核验每条日志记录，保留空占位符 "-"。
 
@@ -11,7 +11,7 @@ W3C Extended Log Format 访问日志解析，校验 #Fields: 列头定义并按�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import format_w3c;`：
 
 ```sh
-k add kense-labs/k-format-w3c --version "^0.1.0"
+k add kense-labs/k-format-w3c --version "^0.1.1"
 k lock
 k audit
 ```

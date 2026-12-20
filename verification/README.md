@@ -1,6 +1,6 @@
 # 有限域契约验证
 
-- 实现提交 `193b9c615e8b7815dd138d98eafe3ebd13c5118c`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `62ec465d77a9c20e63536ca3bb0e2242a50d26bc`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为W3C Extended Log Format 访问日志解析，校验 #Fields: 列头定义并按列数严格核验每条日志记录，保留空占位符 "-"。
 - [独立判据及枚举](model.k) 生成 16 个观察值，期望为真的有 4 个，为假的有 12 个。
 - 输入边界为覆盖合法 #Fields 与多行记录、缺失 #Fields 头、列数不匹配与空行注释共 24 组样本。
