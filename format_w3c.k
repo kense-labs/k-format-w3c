@@ -25,7 +25,7 @@ fn parse_access(src: const u8[:], out: W3cLog&) -> i64 {
             continue;
         }
         if starts_with(line, "#Fields:") {
-            let cols = format_w3c_core::count_space_tokens(trim(line[8..]));
+            let cols = format_w3c_core::count_space_tokens(trim(format_w3c_core::_k_sub(line[..], 8, line.len)));
             if cols <= 0 {
                 out.error_line = lineno;
                 return 1;
