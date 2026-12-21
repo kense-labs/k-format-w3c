@@ -2,6 +2,13 @@
 
 All notable changes to `k-format-w3c` follow [SemVer 2.0.0](https://semver.org/) and the K ecosystem versioning policy.
 
+## [0.2.0] - 2026-12-22
+
+### Added
+- `find_field_index(fields_line, field_name)`: locate 0-based column index in a `#Fields:` directive.
+- `get_column(row, col_idx, out)`: extract the `col_idx`-th space-delimited column from a log row.
+- `is_empty_value(val)`: check for empty or `-` missing-value placeholder.
+
 ## [0.1.3] - 2026-12-21
 
 ### Performance & Verification

@@ -3,8 +3,11 @@
 建议导入名为 `format_w3c`。以下为讨论用伪签名，未承诺 K ABI。
 
 ```text
-parse_access(input, options) -> Result
-w3c_diagnostic(error) -> Diagnostic
+parse_access(src, out) -> i64
+find_field_index(fields_line, field_name) -> i64
+get_column(row, col_idx, out) -> bool
+is_empty_value(val) -> bool
+w3c_diagnostic(rc) -> const u8[:]
 ```
 
 | 契约 | 含义 |

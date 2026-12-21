@@ -33,4 +33,9 @@ fn main() {
             }
         }
     }
+
+    let ci = format_w3c::find_field_index("#Fields: date cs-uri sc-status", "cs-uri");
+    var col: u8[..127] = "";
+    let ok_c = format_w3c::get_column("2026-01-01 - 200", ci, col);
+    law(idx, true, ci == 1 && ok_c, format_w3c::is_empty_value(col[..]));
 }
