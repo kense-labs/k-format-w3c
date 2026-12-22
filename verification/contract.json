@@ -2,7 +2,14 @@
   "scope": "W3C Extended Log Format 访问日志解析，校验 #Fields: 列头定义并按列数严格核验每条日志记录，保留空占位符 \"-\"。",
   "domain": "覆盖合法 #Fields 与多行记录、缺失 #Fields 头、列数不匹配与空行注释共 24 组样本。",
   "mutant": [
-    "if col_cnt != next.field_count {",
-    "if col_cnt > next.field_count + 99 {"
-  ]
+    "if col_cnt != field_count {",
+    "if col_cnt > field_count + 99 {"
+  ],
+  "verifiedBounds": {
+    "full": 17,
+    "prefix": 16,
+    "previousFull": 16,
+    "previousSource": "9144bee2f689f679cf33695da37defbf9d21f39a",
+    "preservedRowsSha256": "f976a86933ebe8df149d9f5a2f261a1eb828ccc1bd4aa4591b4a515015f30c4a"
+  }
 }
